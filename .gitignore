@@ -1,0 +1,19 @@
+# Segredos: nunca vão para o repositório
+.env
+.env.*
+!.env.example
+
+# Dependências e arquivos gerados
+node_modules/
+dist/
+build/
+target/
+
+# Configurações pessoais de editor
+.vscode/
+.idea/
+
+# Lixo do sistema
+.DS_Store
+Thumbs.db
+*.log
